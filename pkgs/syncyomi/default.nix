@@ -75,7 +75,12 @@ buildGoModule rec {
     mv $out/bin/SyncYomi $out/bin/syncyomi
   '';
 
-  passthru.updateScript = nix-update-script { };
+  passthru.updateScript = nix-update-script {
+    extraArgs = [
+      "--subpackage"
+      "web"
+    ];
+  };
 
   meta = {
     description = "Open-source project to synchronize Tachiyomi manga reading progress and library across multiple devices";
