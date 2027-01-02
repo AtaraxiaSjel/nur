@@ -8,13 +8,13 @@
 
 buildGoModule (finalAttrs: {
   pname = "engram";
-  version = "3.9.0";
+  version = "3.11.0";
 
   src = fetchFromGitHub {
     owner = "Gentleman-Programming";
     repo = "engram";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-f08asWbGdlOtO9VxxOd/b+MqBnGjv44zGLxG1HbqdxQ=";
+    hash = "sha256-E5kL1GwHGCIl4Fw6S8g/KP3uAmLlYCip4HTFqvJ4KX8=";
   };
 
   vendorHash = "sha256-nWYwLLVns/KDBxvklj7YCHOBKLNAc7LvDHq4blkKA7g=";
