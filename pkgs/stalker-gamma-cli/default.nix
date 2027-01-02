@@ -18,13 +18,13 @@
   writeShellScript,
 }:
 let
-  version = "1.52.0";
+  version = "1.54.1";
 
   src = fetchFromGitHub {
     owner = "FaithBeam";
     repo = "stalker-gamma-cli";
     rev = version;
-    sha256 = "sha256-k4smjGe+nIRSXC2yj8ed4HvVa+35ioB1dk1LhfDVNKg=";
+    sha256 = "sha256-3SoJ50PuunbzTd6WH7R9vdX8578ZNEduZPDYKGoKu6k=";
   };
 in
 {
